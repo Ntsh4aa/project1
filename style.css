@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, Verdana,  sans-serif; /* keluarga font */
+    font-size: 11pt; /* Ukuran font utama di <p></p>  */
+    background-color: #5b7781; /* Warna latar belakang laman web */
+    color: #333; /* Warna teks */ 
+}
+h1 {
+    color: #6dbd5b; /* Warna tajuk */
+    font-size: 24pt; /* Ukuran font tajuk */
+    font-family: Georgia, Times, serif; /* Keluarga font yang digunakan di tajuk (header) */
+    border-bottom: 2px solid blue;
+    padding-bottom: 2px;
+    text-align: center; /* Menyelaraskan tajuk ke tengah */
+}
+h2 {
+    color: #00aeff; /* Warna tajuk */
+    font-size: 24pt; /* Ukuran font tajuk */
+    font-family: Georgia, Times, serif; /* Keluarga font yang digunakan di tajuk (header) */
+    text-decoration-line: underline;
+    text-decoration-color: blue;
+    
+}
+/* img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+} */
+@keyframes color-change {
+    0% {
+      color: blue;
+    }
+  
+    50% {
+      color: red;
+    }
+  
+    100% {
+      color: green;
+    }
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); color: #00aeff; text-shadow: none; }
+  50% { transform: scale(1.05); color: #ff6b6b; text-shadow: 0 0 8px rgba(255,107,107,0.8); }
+  100% { transform: scale(1); color: #00aeff; text-shadow: none; }
+}
+
+h2:hover {
+  transform-origin: center;
+  animation: pulse 800ms ease-in-out infinite;
+}
+
+p:hover { animation: color-change 100000s infinite;}
+/* p:hover { animation: color-change 3000s infinite;} */
