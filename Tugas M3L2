@@ -1,0 +1,32 @@
+import random
+from flask import request
+
+@app.route("/rahasia")
+def rahasia():
+    mode = request.args.get("mode", "default")
+
+    if mode == "coin":
+        result = random.choice(["Kepala", "Ekor"])
+        return f"Hasil lemparan: {result}"
+
+    elif mode == "password":
+        elements = "+-/*!&$#?=@<>"
+        password = "".join(random.choice(elements) for i in range(10))
+        return f"Kata sandi rahasiamu: {password}"
+
+    elif mode == "meme":
+        memes = [
+            "https://i.imgflip.com/1bij.jpg",
+            "https://i.imgflip.com/26am.jpg",
+            "https://i.imgflip.com/30zz5g.jpg"
+        ]
+        return f'<img src="{random.choice(memes)}" alt="Meme Acak">'
+
+    elif mode == "teka":
+        return "Aku punya banyak jarum tapi tidak bisa menjahit. Siapakah aku? ⏰"
+
+    else:
+        return """
+        <h2>Halaman Rahasia 🔮</h2>
+        <p>Pilih mode dengan menambahkan ?mode=coin, ?mode=password, ?mode=meme, atau ?mode=teka di URL!</p>
+        """
