@@ -1,0 +1,46 @@
+# import speech_recognition as speech_recog#+
+
+# # language="id" for Indonesian
+# #### V1 - function
+# def speech():
+#    mic = speech_recog.Microphone()
+#    recog = speech_recog.Recognizer()
+
+#    with mic as audio_file:
+#        recog.adjust_for_ambient_noise(audio_file)
+#        audio = recog.listen(audio_file)
+#        return recog.recognize_google(audio, language="cmn-Hans-CN") # type: ignore
+
+# #### V2 - script special for local testing
+# mic = speech_recog.Microphone() # device_index=2 dalam tanda kurung jika perlu spesifik mikrofon
+# recog = speech_recog.Recognizer()
+
+# with mic as audio_file:
+#     print("Speak in Chinese...")
+
+#     recog.adjust_for_ambient_noise(audio_file)
+#     audio = recog.listen(audio_file)
+
+#     print("Converting to text...")
+#     print("You said: " + recog.recognize_google(audio, language="zh-CN")) # type: ignore
+# mic = speech_recog.Microphone() # device_index=2 dalam tanda kurung jika perlu spesifik mikrofon
+# recog = speech_recog.Recognizer()
+
+# with mic as audio_file:
+#     print("Speak in English...")
+
+#     recog.adjust_for_ambient_noise(audio_file)
+#     audio = recog.listen(audio_file)
+
+#     print("Converting to text...")
+#     print("You said: " + recog.recognize_google(audio, language="en-US")) # type: ignore
+
+# from googletrans import Translator
+# # 📋 Bagaimana cara menggunakannya?
+# # Setelah kita menerima transkripsi dari pesan pengguna, kita ingin menerjemahkan teks ini ke bahasa lain.
+
+# text = recog.recognize_google(audio, language="en-US") #type: ignore
+# translator = Translator()
+# translated = translator.translate(text, dest='id')  # Kode 'id' adalah kode untuk bahasa Indonesia
+
+# print("🌍 Terjemahan ke Bahasa Indonesia:", translated.text)
